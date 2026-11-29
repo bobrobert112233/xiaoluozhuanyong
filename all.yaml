@@ -1,384 +1,452 @@
 proxies:
-    - name: ❓Other_1|182KB/s|R002-260618
-      port: 9002
-      server: 138.199.35.209
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_2|193KB/s|R002-260618
-      port: 9002
-      server: 138.199.35.198
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_3|165KB/s|P002-260618
-      password: None
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_4|273KB/s|P002-260618
-      password: None
-      port: 9002
-      server: 138.199.35.210
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F8\U0001F1ECSG_1|1.8MB/s|R002-260618"
-      password: e4b72b531a2d10900519
-      port: 443
-      server: 146.70.29.45
-      sni: 92461d2d.acsnet.co
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-      username: testuser1
-    - name: ❓Other_5|136KB/s|R002-260618
-      password: None
-      port: 9002
-      server: 138.199.35.200
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_6|194KB/s
-      password: ""
-      port: 9002
-      server: 138.199.35.196
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_1|221KB/s|R002-260618"
-      port: 9002
-      server: 138.199.35.216
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_7|154KB/s|P002-260618
-      password: None
-      port: 9002
-      server: 138.199.35.205
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_8|195KB/s|Z001-260618
-      port: 443
-      server: fan.226278.xyz
-      sni: fan.226278.xyz
-      sub_tag: Z001-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_9|135KB/s|R002-260618
-      port: 9002
-      server: 138.199.35.202
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_10|174KB/s|R002-260618
-      port: 9002
-      server: 138.199.35.212
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_11|193KB/s|P002-260618
-      password: None
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: ❓Other_12|275KB/s|P002-260618
-      password: "null"
-      port: 9002
-      server: 138.199.35.220
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: ❓Other_13|761KB/s
-      password: ""
-      port: 9443
-      server: 149.88.99.209
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-    - name: ❓Other_14|227KB/s|R002-260618
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      sub_tag: R002-260618
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1FA\U0001F1F8US_2|212KB/s"
-      password: None
-      port: 9002
-      server: 138.199.35.195
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: null
-    - name: ❓Other_15|172KB/s
-      password: None
-      port: 9002
-      server: 138.199.35.218
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: null
-    - name: ❓Other_16|394KB/s
-      password: null
-      port: 9002
-      server: 138.199.35.213
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: null
-    - name: ❓Other_17|293KB/s
-      password: "null"
-      port: 443
-      server: fan.365747.xyz
-      skip-cert-verify: true
-      sni: fan.365747.xyz
-      tls: true
-      type: http
-      username: "null"
-    - cipher: aes-256-cfb
-      delay: 498
-      name: ❓Other_18|845KB/s
-      password: amazonskr05
-      port: 443
-      server: 54.90.169.61
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_1|2.6MB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.90
       type: ss
       udp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_19|2.2MB/s
-      network: tcp
-      port: "28243"
-      reality-opts:
-        public-key: IXxfPvq2OkbSuA-ZTBFpMzkDU1uO8dEI1e7s9VfHh1Y
-        short-id: 7996bf4dcf194d18
-      server: 18.139.227.162
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_1|633KB/s"
-      network: tcp
-      port: "38830"
-      reality-opts:
-        public-key: 5E5p5boHrgCyBlt5qZPX1XozU9I90JoBgS4zmXngllI
-        short-id: ac12ed79
-      server: 13.230.30.102
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_20|310KB/s
-      network: tcp
-      port: "54865"
-      reality-opts:
-        public-key: frK9LTk4kF7lh4-ZVCuHCQm87Oy6uboRtoS-o6Fb6WE
-        short-id: "7436"
-      server: 178.79.129.203
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_21|1.1MB/s
-      network: tcp
-      port: "2087"
-      reality-opts:
-        public-key: 8w1MyEJV4l9QeNWbYMXny5tTLNTw_9nsQ7jOuiQhix4
-        short-id: 9f8e7d6c5b4a3210
-      server: secret-test-nl1.minetis.net
-      servername: hh.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: ac9a573b-67ff-4953-9e13-4cf43576f8f0
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_22|198KB/s
-      network: tcp
-      port: "2063"
-      reality-opts:
-        public-key: MMpt_jWc4J3oySBdf5sPDVRkiWlZmOObth6A1scM9BM
-        short-id: ""
-      server: pl-waw.dontblockmepls.com
-      servername: rusbid.de
-      tls: true
-      type: vless
-      udp: true
-      uuid: b18d5990-96eb-4587-a386-7f8ef7591e6a
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_1|939KB/s"
-      network: tcp
-      port: "56890"
-      reality-opts:
-        public-key: rLwUhSlO07MqPfOOvNjRfmFSHrByCO7r4NpgTt2YkCE
-        short-id: "13500590"
-      server: 172.239.19.53
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - client-fingerprint: chrome
-      name: ❓Other_23|547KB/s
-      network: ws
-      password: humanity
-      port: "443"
-      server: 130.250.137.171
-      skip-cert-verify: false
-      sni: www.ignitelimit.com
-      type: trojan
-      udp: true
-      ws-opts:
-        headers:
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
-        path: /assignment
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_24|1.5MB/s
-      network: tcp
-      port: "20975"
-      reality-opts:
-        public-key: GVg6RWWCJfXATSmArzQD69rXqs9-804Ot-_uX3WrJE4
-        short-id: 2bb0dc48
-      server: 18.136.119.69
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_25|514KB/s
-      network: tcp
-      port: "20855"
-      reality-opts:
-        public-key: c6Pu0_yAYxIrnYjbwIYLsKB_xhcLsk17BgojLeaIvE8
-        short-id: efe9
-      server: 172.104.237.173
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d00d9d18-20cf-4191-be76-6f73d43a27ec
-      xudp: true
-    - name: "\U0001F1EF\U0001F1F5JP_2|201KB/s"
-      network: ws
-      port: 443
-      server: 43.174.195.1
-      servername: kv.074167.xyz
+    - name: "\U0001F1ED\U0001F1F0HK_1|236KB/s|P002-260618"
+      port: 3128
+      server: 119.28.24.235
       skip-cert-verify: true
+      sub_tag: P002-260618
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-      ws-opts:
-        headers:
-            Host: kv.074167.xyz
-        path: /
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F0\U0001F1F7KR_1|849KB/s"
+    - client-fingerprint: qq
+      name: ❓Other_1|637KB/s
+      network: xhttp
       port: 443
       reality-opts:
-        public-key: VfrYrzfyQqgaVeMozagueBL7lvbbU1JB6RHfGJk4enU
-        short-id: 281c396bb44c48da
-      server: 43.108.18.193
-      servername: learn.microsoft.com
+        public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
+        short-id: d115b28714b7f1c6
+      server: lesson134.schoolpizorbz.xyz
+      servername: lesson134.schoolpizorbz.xyz
       tls: true
       type: vless
-      uuid: 809f043c-86cd-466d-9340-3769bc949e66
-    - auth: f25f19f29ce3fb53a35bf1b35b452a43
-      name: ❓Other_26|2.2MB/s
-      password: f25f19f29ce3fb53a35bf1b35b452a43
-      port: 50160
-      server: 129.159.156.109
+      udp: true
+      uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+      xhttp-opts:
+        host: lesson134.schoolpizorbz.xyz
+        mode: auto
+        path: /01bd7d73e1
+    - auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      name: ❓Other_2|629KB/s
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: 13337
+      server: uk-tube-01.stre4m.net
       skip-cert-verify: true
-      sni: www.bing.com
+      sni: mother-earth.fyi
       type: hysteria2
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_2|468KB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.72
+      type: ss
       udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_3|474KB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.81
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_4|454KB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.63
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_5|441KB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.27
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: ❓Other_3|617KB/s
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.54
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_6|338KB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.18
+      type: ss
+      udp: true
+    - client-fingerprint: firefox
+      name: ❓Other_4|168KB/s
+      network: xhttp
+      port: 443
+      reality-opts:
+        public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
+        short-id: d115b28714b7f1c6
+      server: 31.77.9.90
+      servername: lesson134.schoolpizorbz.xyz
+      tls: true
+      type: vless
+      udp: true
+      uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+      xhttp-opts:
+        host: lesson134.schoolpizorbz.xyz
+        path: /01bd7d73e1
+    - client-fingerprint: chrome
+      name: ❓Other_5|788KB/s
+      network: xhttp
+      port: 8443
+      reality-opts:
+        public-key: dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E
+        short-id: 1940e849
+      server: 37.16.74.45
+      servername: www.marktplaats.nl
+      tls: true
+      type: vless
+      udp: true
+      uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+      xhttp-opts:
+        host: www.marktplaats.nl
+        mode: auto
+        path: /api/v6/media/22154fc8/
+    - cipher: aes-256-gcm
+      delay: 637
+      name: ❓Other_6|518KB/s
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.45
+      type: ss
+    - cipher: aes-256-gcm
+      country: "\U0001F1F3\U0001F1FF NZ"
+      delay: 616
+      name: ❓Other_7|815KB/s
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.36
+      type: ss
+    - cipher: aes-256-gcm
+      delay: 554
+      name: ❓Other_8|278KB/s
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 202.50.253.99
+      type: ss
     - client-fingerprint: chrome
       encryption: none
+      fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+      name: ❓Other_9|2.4MB/s
+      network: xhttp
+      port: "443"
+      server: ipfast.kingmna.com
+      servername: cdn.akamai.steamstatic.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+      xhttp-opts:
+        host: abazsaargozashteh.com
+        mode: auto
+        path: /
+      xudp: true
+    - alpn:
+        - h2
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_10|508KB/s
+      network: tcp
+      port: "2053"
+      server: static.235.190.233.167.clients.your-server.de
+      tls: true
+      type: vless
+      udp: true
+      uuid: 303dcac0-d156-4710-b688-b9662db92bef
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_11|1.2MB/s
+      network: tcp
+      port: "8443"
+      reality-opts:
+        public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+        short-id: 8c5d1aac44870976
+      server: 31.58.212.76
+      servername: frames.larchstatic.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+      xudp: true
+    - name: ❓Other_12|1.5MB/s|K001-260618
+      password: "null"
+      port: 23856
+      server: 51.159.225.196
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1ED\U0001F1F0HK_2|150KB/s|R002-260618"
+      port: 443
+      server: fan.240104.xyz
+      skip-cert-verify: true
+      sni: fan.240104.xyz
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_13|628KB/s|K001-260618
+      password: ""
+      port: 9443
+      server: 76.164.193.18
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      username: ""
+    - name: ❓Other_14|744KB/s
+      password: ""
+      port: 9443
+      server: 37.221.113.162
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: ""
+    - name: "\U0001F1EE\U0001F1E9ID_1|442KB/s|R002-260618"
+      port: 443
+      server: 178.248.73.58
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_15|847KB/s|R002-260618
+      password: jHsK2gqs
+      port: 62000
+      server: 103.184.113.190
+      sub_tag: R002-260618
+      type: socks5
+      udp: true
+      username: qT46DZLv
+    - name: ❓Other_16|160KB/s|R002-260618
+      port: 443
+      server: 31.7.62.50
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_17|1.4MB/s|R002-260618
+      port: 9443
+      server: 37.120.233.34
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_18|150KB/s|R002-260618
+      port: 443
+      server: 185.246.153.28
+      skip-cert-verify: true
+      sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FB\U0001F1F3VN_1|282KB/s|K001-260618"
+      password: ""
+      port: 8443
+      server: 14.225.71.128
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      username: ""
+    - name: ❓Other_19|235KB/s
+      password: "null"
+      port: 443
+      server: 172.64.69.89
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_20|396KB/s|R002-260618
+      port: 443
+      server: 176.94.74.21
+      skip-cert-verify: true
+      sni: 176.94.74.21
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_21|313KB/s|K001-260618
+      password: None
+      port: 443
+      server: 34.249.214.108
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      username: ""
+    - name: ❓Other_22|1.4MB/s|R002-260618
+      port: 443
+      server: 103.86.117.202
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_23|1.8MB/s|K001-260618
+      password: ""
+      port: 443
+      server: 14.225.71.128
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      username: ""
+    - name: ❓Other_24|793KB/s|P002-260618
+      password: None
+      port: 443
+      server: 31.7.62.50
+      skip-cert-verify: true
+      sub_tag: P002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_25|190KB/s
+      password: "null"
+      port: 443
+      server: 87.106.223.158
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_26|1.4MB/s|R002-260618
+      port: 8081
+      server: 31.32.19.111
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EE\U0001F1E9ID_2|2.9MB/s|R002-260618"
+      port: 443
+      server: 103.86.116.118
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: ❓Other_27|234KB/s|R002-260618
+      password: "null"
+      port: 443
+      server: 51.158.243.91
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: ❓Other_28|175KB/s|R002-260618
+      port: 443
+      server: 213.109.163.119
+      skip-cert-verify: true
+      sub_tag: R002-260618
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F9\U0001F1FCTW_1|667KB/s"
+      password: 2902c46c8493
+      port: 443
+      server: er8u54dh.df6h451rh.xin
+      skip-cert-verify: true
+      sni: px.ads.linkedin.com
+      type: anytls
+      udp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1F9\U0001F1FCTW_2|139KB/s"
+      password: 2902c46c8493
+      port: 443
+      server: rtifgjdr.df6h451rh.xin
+      skip-cert-verify: true
+      sni: docs.microsoft.com
+      type: anytls
+      udp: true
+    - alpn:
+        - h2
+      client-fingerprint: firefox
       grpc-opts:
-        grpc-service-name: cdn.v1.AssetService
-      name: ❓Other_27|2.9MB/s
+        grpc-mode: gun
+        grpc-service-name: mobile.api.Event
+      name: ❓Other_29|972KB/s
       network: grpc
       port: 443
-      server: 72.4.65.116
-      servername: assets-de2.pleiades.codes
+      server: leviko-ru0640.shopingggg.ir
+      servername: vps3.nemnogogo.com
       tls: true
       type: vless
       udp: true
-      uuid: 0dca2cfe-98eb-4f9d-9a47-cf87510c558b
-      xudp: true
-    - down: ""
-      fingerprint: ""
-      name: ❓Other_28|3.0MB/s
-      obfs: ""
-      obfs-password: ""
-      password: 6c077487-06af-4fb1-9e46-d485d98f0a31
-      port: "52454"
-      server: 45.88.43.116
+      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    - name: ❓Other_30|242KB/s
+      password: 0324fbc29561
+      port: 443
+      server: mfjh645drfj1dr6j5.df6h451rh.xin
       skip-cert-verify: true
-      sni: 45.88.43.116
-      type: hysteria2
-      up: ""
+      sni: px.ads.linkedin.com
+      type: anytls
+      udp: true
+    - client-fingerprint: chrome
+      grpc-opts:
+        grpc-service-name: mobile.api.Event
+      name: ❓Other_31|394KB/s
+      network: grpc
+      port: 443
+      server: 201.51.12.98
+      servername: vps3.nemnogogo.com
+      skip-cert-verify: true
+      sni: vps3.nemnogogo.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    - grpc-opts:
+        grpc-service-name: mobile.api.Event
+      name: ❓Other_32|1.8MB/s
+      network: grpc
+      port: 443
+      server: vps3.nemnogogo.com
+      servername: vps3.nemnogogo.com
+      skip-cert-verify: true
+      sni: vps3.nemnogogo.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    - name: ❓Other_33|187KB/s
+      port: 443
+      server: fan.571589.xyz
+      tls: true
+      type: http
+    - name: ❓Other_34|4.2MB/s
+      password: ""
+      port: "1080"
+      server: 183.106.215.208
+      skip-cert-verify: true
+      type: socks5
+      username: ""
